@@ -11,11 +11,13 @@
 
         private void OnCounterClicked(object? sender, EventArgs e)
         {
+          
          
         }
 
         private void Button_Clicked(object sender, EventArgs e)
         {
+            decimal importe = Convert.ToDouble
 
         }
 
